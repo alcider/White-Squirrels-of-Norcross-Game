@@ -32,6 +32,6 @@ public class TotalSetter : MonoBehaviour
             End_Of_Level.y = 5;
             End_Of_Level.x = 280;
         }
-        Destroy(gameObject);
+        Debug.Log("Level info sent successfully.");
     }
 }

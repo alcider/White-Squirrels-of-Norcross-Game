@@ -9,6 +9,7 @@ TagManager:
   - Enemy
   - End level
   - demo
+  - Secret
   layers:
   - Default
   - TransparentFX
