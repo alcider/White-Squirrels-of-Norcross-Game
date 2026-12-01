@@ -245,4 +245,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   EnemyUpperBody: {fileID: 8796300898167637481}
-  EnemySpeed: 5
+  EnemySpeed: 6
