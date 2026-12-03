@@ -1,22 +1,27 @@
-using UnityEditor.Tilemaps;
+using UnityEngine.Tilemaps;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-public class Invisible_Wall_No_counter : MonoBehaviour
+public class InvisibleWall : MonoBehaviour
 {
-    SpriteRenderer o_renderer;
+    SpriteRenderer w_renderer;
     bool hasBeenFound = false;
     public static int secretsFound;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        o_renderer = gameObject.GetComponent<SpriteRenderer>();
+        w_renderer = gameObject.GetComponent<SpriteRenderer>();
     }
 
     private void OnTriggerEnter2D(Collider2D collider)
     {
         if (collider.gameObject.CompareTag("Player")){
-            o_renderer.color = new Color(1f, 1f, 1f, 0.5f);
+            w_renderer.color = new Color(1f, 1f, 1f, 0.5f);
+            if (hasBeenFound == false)
+            {
+                secretsFound += 1;
+                hasBeenFound = true;
+            }
         }
     }
 
@@ -24,7 +29,7 @@ public class Invisible_Wall_No_counter : MonoBehaviour
     {
         if (collider.gameObject.CompareTag("Player"))
         {
-            o_renderer.color = new Color(1f, 1f, 1f, 1f);
+            w_renderer.color = new Color(1f, 1f, 1f, 1f);
         }
     }
 
