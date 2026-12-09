@@ -10,9 +10,10 @@ GameObject:
   m_Component:
   - component: {fileID: 3327228194659332779}
   - component: {fileID: 1156783912236991408}
-  - component: {fileID: 1270463019741052887}
   - component: {fileID: 7086888951527843916}
-  m_Layer: 0
+  - component: {fileID: 7728918177053363634}
+  - component: {fileID: 5950799418172440298}
+  m_Layer: 6
   m_Name: Big Acorn (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 31.769, y: 22.157, z: 0}
-  m_LocalScale: {x: 4, y: 4, z: 1}
+  m_LocalScale: {x: 13.333333, y: 13.333333, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -89,20 +90,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &1270463019741052887
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 393505814710229788}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 64918dad293101e48834ff7a816865fc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  NumberOfAcorns: 0
-  acorncollectioncounter: {fileID: 1157600898830876660, guid: 394c2116227635a4cb99e4a63eaa8788, type: 3}
 --- !u!61 &7086888951527843916
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -149,3 +136,28 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.17381, y: 0.2377148}
   m_EdgeRadius: 0
+--- !u!114 &7728918177053363634
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 393505814710229788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fb57a3da4bcf234ea68fa51e9acbfa9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  AcornValue: 15
+--- !u!114 &5950799418172440298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 393505814710229788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71fd054a79aaf7840b6e37c768069b62, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
