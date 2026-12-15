@@ -6,6 +6,8 @@ using System;
 public class SecretWall : MonoBehaviour
 {
     SpriteRenderer ObjectRenderer;
+
+    [SerializeField] bool ShouldCount = true;
     bool IsFound;
 
     public static event Action OnSecretWallFound;
@@ -22,7 +24,11 @@ public class SecretWall : MonoBehaviour
             if (IsFound == false)
             {
                 IsFound = true;
-                OnSecretWallFound?.Invoke();
+                if (ShouldCount)
+                {
+                    OnSecretWallFound?.Invoke();
+                }
+                
             }
         }
     }
