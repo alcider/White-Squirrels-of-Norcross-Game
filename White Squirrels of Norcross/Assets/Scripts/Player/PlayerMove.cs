@@ -1,11 +1,15 @@
-using TMPro;
 using UnityEngine;
+using System.Collections;
 
 public class PlayerMove : MonoBehaviour
 {
 
     //Adustable player speed, adjusted within unity editor
     [SerializeField] float CurrentPlayerSpeed;
+
+    [SerializeField]  Animator PlayerAnimator;
+
+    SpriteRenderer SpriteRenderer;
     Vector2 currentMoveVector;
     //Reference to 2dRigidbody and 2dRigbidbody slidemovement reference
     Rigidbody2D rb;
@@ -25,11 +29,14 @@ public class PlayerMove : MonoBehaviour
     {
         //Connected Component on GameObject is referenced to the variable "rb" apon start
         rb = GetComponent<Rigidbody2D>();
+        SpriteRenderer = GetComponent<SpriteRenderer>();
+        StartCoroutine(UpdateIsMove());
     }
     private void FixedUpdate()
     {
         MovePlayer();
         SpeedHandlerPlayer();
+        UpdateYVel();
     }
 
     //Method which uses currentMoveVector to move the player using the CurretPlayerSpeed by adjusting the velocity.
@@ -45,6 +52,7 @@ public class PlayerMove : MonoBehaviour
         if (Mathf.Abs(currentMoveVector.x) == 1)
         {
             rb.linearVelocity = new Vector2(currentMoveVector.x * CurrentPlayerSpeed, rb.linearVelocity.y);
+            
         }
         /*ELSE, if currentMoveVector.x returns nothing,(if it returns 0), then the rigidbody's x velocity is set to 0, while the 
         y velocity is left alone.
@@ -64,6 +72,14 @@ public class PlayerMove : MonoBehaviour
     private void UpdateMoveVector(Vector2 moveVector)
     {
         currentMoveVector = moveVector;
+        if (moveVector.x < 0)
+        {
+            SpriteRenderer.flipX = true;
+        }
+        else if (moveVector.x > 0f)
+        {
+            SpriteRenderer.flipX = false;
+        }
     }
 
     /*This method uses the current rigidbody x velocity, compares it to the set CurrentPlayerSpeed, and if its higher than the 
@@ -78,5 +94,29 @@ public class PlayerMove : MonoBehaviour
             Vector2 PlayerSpeedVelocity = BaseXVelocity.normalized * CurrentPlayerSpeed;
             rb.linearVelocity = new Vector2(PlayerSpeedVelocity.x, rb.linearVelocity.y);
         }
+    }
+
+    private void UpdateYVel()
+    {
+        PlayerAnimator.SetFloat("YVal", rb.linearVelocity.y);
+    }
+
+    private IEnumerator UpdateIsMove()
+    {
+        while (true)
+        {
+            yield return new WaitForSeconds(0.1f);
+
+            if (Mathf.Abs(currentMoveVector.x) == 1)
+            {
+                PlayerAnimator.SetBool("IsMoving", true);
+            }
+            else
+            {
+                
+                PlayerAnimator.SetBool("IsMoving", false);
+            }
+        }
+        
     }
 }

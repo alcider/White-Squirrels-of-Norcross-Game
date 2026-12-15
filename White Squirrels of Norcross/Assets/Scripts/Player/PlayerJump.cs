@@ -8,6 +8,7 @@ public class PlayerJump : MonoBehaviour
     [SerializeField] Transform FloorLocation; // Variable on the location of the players feet (typically as child of player capsule )
     [SerializeField] LayerMask AcceptableLayers; // Variable of Layermask of floors in game
     [SerializeField] int CurrentExtraJumpsLeft; //Variable which holds how many jumps left
+    [SerializeField] Animator PlayerAnimator;
     int InitalExtraJumps; //Variable used to hold the initial jumps left
     bool IsGrounded; //Variable used to check if player is grounded
     Rigidbody2D rb; //Rigidbody variable
@@ -46,11 +47,13 @@ public class PlayerJump : MonoBehaviour
         {
             //If raycast detects object that has the FloorLayer matrix, itll set IsGrounded to true
             IsGrounded = true;
+            PlayerAnimator.SetBool("IsGrounded", true);
         }
         else
         {
             //ELSE, itll enable a coroutine SetIsGroundedFalseTimer.
             StartCoroutine(SetIsGroundedFalseTimer());
+            PlayerAnimator.SetBool("IsGrounded", false);
         }
     }
 

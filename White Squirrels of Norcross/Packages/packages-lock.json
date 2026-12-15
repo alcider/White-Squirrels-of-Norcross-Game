@@ -1,5 +1,12 @@
 {
   "dependencies": {
+    "com.github.stella2211.unity-autosave": {
+      "version": "https://github.com/Stella2211/unity-autosave.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "2fb08aece1d6abb8d7a62fa3c2349636b6f43654"
+    },
     "com.unity.2d.animation": {
       "version": "10.2.1",
       "depth": 1,

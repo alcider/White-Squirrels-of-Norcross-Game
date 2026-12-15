@@ -10,8 +10,9 @@ GameObject:
   m_Component:
   - component: {fileID: 3711249460019802900}
   - component: {fileID: 3124316138879528125}
-  - component: {fileID: 3195430626897902133}
   - component: {fileID: 7597028710520869384}
+  - component: {fileID: 2455032169738162604}
+  - component: {fileID: 4577777620002297191}
   m_Layer: 0
   m_Name: Normal Acorn
   m_TagString: Collectable
@@ -29,8 +30,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -7.312, y: -9.054, z: 0}
-  m_LocalScale: {x: 4, y: 4, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 5.06, y: 5.06, z: 0.14402024}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -78,7 +79,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 120471353042732168, guid: 0d155f7d1ae346a4795033b5e2f4fa00, type: 3}
+  m_Sprite: {fileID: 1714762266737078639, guid: e516c70a894b31743bc8a2b00b2988ef, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -89,20 +90,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &3195430626897902133
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8172476997380275650}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4ef108a4b91c2b3418e8f9b95a233507, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  acornCounter: {fileID: 1157600898830876660, guid: 394c2116227635a4cb99e4a63eaa8788, type: 3}
-  NumberAcorns: 0
 --- !u!61 &7597028710520869384
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -137,15 +124,40 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0008227825, y: -0.005159855}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.18, y: 0.23}
+    oldSize: {x: 0.56364197, y: 0.66274387}
     newSize: {x: 1, y: 0.5}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.17198801, y: 0.22958851}
+  m_Size: {x: 0.56364197, y: 0.66274387}
   m_EdgeRadius: 0
+--- !u!114 &2455032169738162604
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8172476997380275650}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fb57a3da4bcf234ea68fa51e9acbfa9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  AcornValue: 1
+--- !u!114 &4577777620002297191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8172476997380275650}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71fd054a79aaf7840b6e37c768069b62, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
