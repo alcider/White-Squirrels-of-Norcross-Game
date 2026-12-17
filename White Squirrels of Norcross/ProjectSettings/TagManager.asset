@@ -2,14 +2,8 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 3
-  tags:
-  - Collectable
-  - Ground
-  - Enemy
-  - End level
-  - demo
-  - Secret
+  serializedVersion: 2
+  tags: []
   layers:
   - Default
   - TransparentFX
@@ -17,8 +11,8 @@ TagManager:
   - 
   - Water
   - UI
-  - Floor
-  - Enemy
+  - 
+  - 
   - 
   - 
   - 
@@ -47,5 +41,3 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
-  m_RenderingLayers:
-  - Default
